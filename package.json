@@ -20,7 +20,7 @@
   "author": "MultiversX",
   "license": "MIT",
   "devDependencies": {
-    "@multiversx/sdk-core": "^16.0.0",
+    "@multiversx/sdk-core": "^16.1.0",
     "@types/jest": "30.0.0",
     "@types/node": "26.6.6",
     "jest": "30.5.2",
